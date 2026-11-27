@@ -1,0 +1,16 @@
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.AssemblyInfoInputs.cache
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.AssemblyInfo.cs
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.csproj.CoreCompileInputs.cache
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\bin\Debug\net10.0\Ass5.exe
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\bin\Debug\net10.0\Ass5.deps.json
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\bin\Debug\net10.0\Ass5.runtimeconfig.json
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\bin\Debug\net10.0\Ass5.runtimeconfig.dev.json
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\bin\Debug\net10.0\Ass5.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\bin\Debug\net10.0\Ass5.pdb
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\refint\Ass5.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.pdb
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.genruntimeconfig.cache
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\ref\Ass5.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass5\Ass5\obj\Debug\net10.0\Ass5.csproj.Up2Date
